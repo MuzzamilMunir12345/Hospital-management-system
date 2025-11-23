@@ -1,0 +1,147 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #eef3f9;
+    }
+
+    nav {
+      background-color: #0d6efd;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      position: absolute;
+      left: 40px;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      position: relative;
+      transition: 0.3s ease;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      bottom: -4px;
+      left: 0;
+      background-color: white;
+      transition: 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffd700;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+      }
+
+      .logo {
+        position: static;
+        margin-bottom: 10px;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+      }
+
+      .nav-links a {
+        padding: 10px 0;
+        width: 100%;
+      }
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #2e8b57, #3cb371);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .register-container {
+      background: #fff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+    .register-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #2e8b57;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+    input:focus, select:focus {
+      border-color: #2e8b57;
+      box-shadow: 0px 0px 8px rgba(46,139,87,0.4);
+    }
+    .btn {
+      background: #2e8b57;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #3cb371;
+    }
+    .error {
+      color: red;
+      font-size: 12px;
+    }
